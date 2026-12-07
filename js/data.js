@@ -1,9 +1,9 @@
 /* Fixtures for the minimal demo: one pull request, two sets of questions, the scoring standard, and stand-in answers for the presenter. */
 window.Viva = window.Viva || {};
 Viva.data = {
-  // The company the demo runs in (a made-up payments company), and the person using it. The avatar file is assets/avatar.jpg.
+  // The company the demo runs in (a made-up payments company), and the person using it. The avatar file is assets/avatar.svg.
   org: { name: 'Harbourpay', team: 'Payments Engineering' },
-  me: { name: 'Tony', role: 'Graduate engineer', avatar: 'assets/avatar.jpg' },
+  me: { name: 'Tony', role: 'Graduate engineer', avatar: 'assets/avatar.svg' },
   // The senior assigned to review this team's checks. A demo identity: the reviewer page is opened by a token, not SSO.
   reviewer: { name: 'Priya Raman', role: 'Senior engineer, Payments' },
   // Default pull request. The GitHub link can override these fields through the URL (see app.js).
